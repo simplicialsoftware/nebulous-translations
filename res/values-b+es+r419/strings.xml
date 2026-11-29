@@ -68,7 +68,7 @@
     <string name="Difficulty_">"Dificultad:"</string>
     <string name="Delay_Disconnect">"Retraso en la desconexión"</string>
 
-    <string name="Max_Players">"Jugadores Máximos"</string>
+    <string name="Max_Players">"Número máximo de jugadores"</string>
     <string name="Min_Players">"Jugadores Mínimos"</string>
 
     <string name="OK">"VALE"</string>
