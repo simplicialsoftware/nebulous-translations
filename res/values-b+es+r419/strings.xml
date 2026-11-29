@@ -253,7 +253,7 @@
     <string name="My_Status_">"Mi estado:"</string>
     <string name="Game_Size_">"Tamaño del mapa:"</string>
 
-    <string name="Server_Restart_">"Reiniciando Servidor:"</string>
+    <string name="Server_Restart_">"Reiniciando servidor:"</string>
     <string name="GOAL_">"¡GOL!"</string>
     <string name="SOCCER">"FÚTBOL"</string>
     <string name="DRAW">"EMPATE"</string>
@@ -394,7 +394,7 @@
     <string name="leaves_">"hojas "</string>
     <string name="Leaf_Collector">"Coleccionista de Hojas"</string>
     <string name="Collect_1000_leaves_">"Recoge 1,000 hojas."</string>
-    <string name="XP_Boost">"Acelerar EXP"</string>
+    <string name="XP_Boost">"Aumento de EXP"</string>
     <string name="Double">"Doble"</string>
     <string name="Hour">"Hora"</string>
     <string name="Hours">"Horas"</string>
