@@ -90,7 +90,7 @@
     <string name="Blue_Team">"Equipo Azul"</string>
     <string name="Yellow_Team">"Equipo Amarillo"</string>
     <string name="Signed_in_as_">"Conectado como:"</string>
-    <string name="Not_signed_in_">"¡No Registrado!"</string>
+    <string name="Not_signed_in_">"No has iniciado sesión"</string>
     <string name="SET_NAME">"CAMBIAR NOMBRE"</string>
     <string name="SIGN_OUT">"CERRAR SESIÓN"</string>
     <string name="ACHIEVEMENTS">"LOGROS"</string>
