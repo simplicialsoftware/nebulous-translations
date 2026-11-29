@@ -56,7 +56,7 @@
 
     <string name="SERVER">"SERVIDOR"</string>
     <string name="Joining_game_in_">"Entrando al juego "</string>
-    <string name="Game_Full">"Juego Lleno"</string>
+    <string name="Game_Full">"Partida llena"</string>
     <string name="US_East">"Centroamérica"</string>
     <string name="US_West">"Norteamérica"</string>
     <string name="Europe">"Europa"</string>
