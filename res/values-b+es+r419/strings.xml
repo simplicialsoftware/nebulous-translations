@@ -39,7 +39,7 @@
     <string name="WINNER_">"GANADOR: "</string>
     <string name="IDLE">"INACTIVO"</string>
     <string name="Name_Invalid_">"Nombre no válido "</string>
-    <string name="Name_Taken_">"Nombre en Uso "</string>
+    <string name="Name_Taken_">"Nombre no disponible "</string>
     <string name="CONNECTED">"CONECTADO"</string>
     <string name="JOINING___">"UNIÉNDOSE…"</string>
     <string name="PLAYING">"JUGANDO"</string>
