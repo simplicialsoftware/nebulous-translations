@@ -336,7 +336,7 @@
     <string name="_in_a_Teams_Game">" في لعبة الفرق"</string>
     <string name="_dots">" النقاط"</string>
     <string name="_player_blobs">" دائرة اللاعب"</string>
-    <string name="Absorb_">"استوعب "</string>
+    <string name="Absorb_">" أستوعب "</string>
     <string name="Collect_">"جمع "</string>
 
     <string name="FFA_CLASSIC">"حر للجميع الكلاسيكية"</string>
@@ -1086,7 +1086,7 @@
     <string name="Dot_Deity">آله النقاط</string>
     <string name="Mass_Mastery">السيطرة على الكتلة</string>
     <string name="Gain_100_000_000_mass">كسب 100,000,000 من الكتلة</string>
-    <string name="VET">سَـنـة</string>
+    <string name="VET">سنة</string>
     <string name="Mute">كتم</string>
     <string name="Unmute">إلغاء الكتم</string>
     <string name="Community">المجتمع</string>
@@ -1361,7 +1361,7 @@ Commands:
     <string name="SUDDEN_ATTACK">هجوم مفاجئ</string>
 
     <string name="sign_in_explanation" translatable="true">
-قم بتسجيل الدخول  للعِب الجماعي."
+قم بتسجيل الدخول  للعب الجماعي."
 
 ستتمكن من:
 - اللعب والتواصل مع لاعبين آخرين حول العالم
@@ -1383,8 +1383,8 @@ Commands:
     <string-array name="control_modes">
         <item>"طبيعي"</item>
         <item>"خاص"</item>
-        <item>"سحب نحو"</item>
-        <item>"اسحب بعيد"</item>
+        <item>"اسحب نحو"</item>
+        <item>"إسحب بعيد"</item>
         <item>"على حافة الهاوية"</item>
         <item>"إمالة"</item>
     </string-array>
