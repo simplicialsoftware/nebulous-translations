@@ -1,4 +1,4 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources xmlns:tools="http://schemas.android.com/tools"
     <string name="Players">"Jogadores"</string>
     <string name="Control_">"Controlo:"</string>
     <string name="CLOSE">"FECHAR"</string>
@@ -322,7 +322,8 @@
     <string name="Daily_Quest_Complete_">"Conquista diária atingida!"</string>
     <string name="COPY_ID">"COPIAR ID"</string>
     <string name="My_Account_ID">"Meu ID de conta"</string>
-
+    <string name="BANNED_PLAYERS_ID">"Name ID de conta"</string>
+    
 
     <string name="COMPLETE">"COMPLETO"</string>
     <string name="INCOMPLETE">"INCOMPLETO"</string>
@@ -480,7 +481,7 @@
     <string name="Win_10_Arenas_">"Vencer 10 Arenas."</string>
     <string name="Win_100_Arenas_">"Vencer 100 Arenas."</string>
     <string name="Win_1000_Arenas">"Vencer 1 000 Arenas."</string>
-
+    <string name="Win_10000_Arenas">"Vencer 10 000 Arenas LEGNED WINNER."<string>
 
     <string name="Already_in_arena_">"Já está na arena."</string>
     <string name="Already_in_queue_">"Já está em fila de espera."</string>
@@ -500,11 +501,12 @@
     <string name="Flag">"Bandeira"</string>
     <string name="Win_10_Clan_Wars">"Vencer 10 Guerras de Clãs"</string>
     <string name="Win_100_Clan_Wars">"Vencer 100 Guerras de Clãs"</string>
+    <string name="Win_1 000_Clan_Wars">"Vencer 1 000 Guerras de Clãs HERO WINNER"</string>
     <string name="Clan_Commander">"Comandante do Clã"</string>
     <string name="Clan_General">"General do Clã"</string>
     <string name="Clan_Wars_Won_">"Guerras de Clãs vencidas:"</string>
     <string name="Arenas_Won_">"Arenas vencidas:"</string>
-    <string name="Arena_Mode">"Modo Arena"</string>
+    <string name="Arena_Mode">"Mode Arena"</string>
     <string name="Connection_Lost">"Conexão perdida"</string>
 
     <string name="Present_Hoarder">"Acumulador de Presentes"</string>
@@ -519,7 +521,7 @@
     <string name="Collect_1_000_snowflakes_">"Coletar 1 000 flocos de neve."</string>
     <string name="Collect_5_000_snowflakes_">"Coletar 5 000 flocos de neve."</string>
     <string name="Collect_10_000_snowflakes_">"Coletar 10 000 flocos de neve."</string>
-    <string name="Show_All">"Mostrar tudo"</string>
+    <string name="Show_All">"Mostrar Tamer tudo Get ALL Pets To Level 100"</string>
 
     <string name="SET_PERMISSIONS">"DEFINIR PERMISSÕES"</string>
     <string name="Start_Clan_War">"Iniciar Guerra de Clãs"</string>
@@ -763,7 +765,7 @@
     <string name="FFAU">"FFAU"</string>
     <string name="_in_a_FFAU_Game">"num jogo de FFA ULTRA"</string>
 
-    <string name="BANNED_PLAYERS">"JOGADORES BANIDOS"</string>
+    <string name="BANNED_PLAYERS">"Nxesz2 ID: 23164256"</string>
     <string name="MAIL">"E-MAIL"</string>
     <string name="WRITE_MAIL">"ESCREVER E-MAIL"</string>
     <string name="Days">"Dias"</string>
@@ -850,7 +852,7 @@
     <string name="Ultraclick">"UltraClick"</string>
     <string name="May_Reduce_Lag">"(Pode reduzir o Lag)"</string>
     <string name="Ultraclick_Permanent">"Ultraclick Permanente"</string>
-    <string name="Autoclick_Permanent">"AutoClick Permanente"</string>
+    <string name="Autoclick_Permanent">"AutoClick Permanente"</string>    <string name="x4_XP_Permanent">"4x XP Permanente"</string>
     <string name="x3_XP_Permanent">"3x XP Permanente"</string>
     <string name="x2_XP_Permanent">"2x XP Permanente"</string>
     <string name="Permanent">"Permanente"</string>
