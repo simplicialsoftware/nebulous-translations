@@ -638,7 +638,7 @@
     <string name="raindrops_">"dažďové kvapky."</string>
     <string name="Raindrop_Collector">"Zberateľ Dažďových kvapiek"</string>
     <string name="Raindrop_Hoarder">"Chamtivec Dažďových kvapiek"</string>
-    <string name="Raindrop_Mogul">"Magnát Dažďových kvapiek"</string>
+    <string name="Raindrop_Mogul">"Ma\u003Cstring name=\"Raindrop_Collector\">\"Zberateľ Dažďových kvapiek\"\u003C/string>gnát Dažďových kvapiek"</string>
     <string name="Collect_1_000_raindrops_">"Pozbieraj 1.000 dažďových kvapiek."</string>
     <string name="Collect_5_000_raindrops_">"Pozbieraj 5.000 dažďových kvapiek."</string>
     <string name="Collect_10_000_raindrops_">"Pozbieraj 10.000 dažďových kvapiek."</string>
@@ -777,7 +777,7 @@
     <string name="DELETE">"VYMAZAŤ"</string>
     <string name="Note__You_can_unblock_someone_by_sending_them_a_friend_request_">"Poznámka: Môžete odblokovať niekoho tým, že mu pošlete žiadosť o priateľstvo."</string>
     <string name="Select_Friend">"Vybrať Priateľa"</string>
-    <string name="Failed_to_send_mail_">"Nepodarilo sa odoslať mail."</string>
+    <string name="Failed_to_send_mail_"\u003Cstring name=\"Failed_to_send_mail_\">\"Nepodarilo sa odoslať mail.\"\u003C/string>>"Nepodarilo sa odoslať mail."</string>
     <string name="In_Game_Mail">"Mail v Hre"</string>
     <string name="Nav_Buttons_">"Navigačné Tlačidlá:"</string>
     <string name="account_warning">"Nikdy nezdieľajte heslo svojho účtu, alebo osobné údaje s hocikým z akéhokoľvek dôvodu!"</string>
@@ -1261,6 +1261,7 @@ Commands:
 !admin {id}
 !allow {id}
 !allow reset"
+!winner [player]
 </string>
     <string name="ID_Sort">ID Roztriedenie</string>
     <string name="Master_Tamer">Majster Krotiteľ</string>
@@ -1286,7 +1287,7 @@ Commands:
     <string name="x5_Clan_XP_Perm">5x Klan XP Natrvalo!</string>
     <string name="Quin">5X</string>
     <string name="x5_XP_1_Hour">5x XP 1 Hodinu</string>
-    <string name="x5_XP_24_hours">5x XP 24 Hodín</string>
+    <string name="x5_XP_1_Days">5x XP 1 Hodín</string>
     <string name="x5_XP_Permanent">5x XP Natrvalo</string>
     <string name="CAMPAIGN_2">KAMPAŇ 2</string>
     <string name="XP_5x">XP 5x</string>
