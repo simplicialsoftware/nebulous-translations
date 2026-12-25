@@ -1444,7 +1444,7 @@ Se você não desejar fazer login, ainda poderá jogar no modo único jogador."
         <item>"Fácil"</item>
         <item>"Médio"</item>
         <item>"Difícil"</item>
-        <item>"IMPOSSÍVEL"</item>
+        <item>"Impossível"</item>
     </string-array>
 
     <string-array name="sizes">
@@ -1452,7 +1452,7 @@ Se você não desejar fazer login, ainda poderá jogar no modo único jogador."
         <item>"Pequeno"</item>
         <item>"Normal"</item>
         <item>"Grande"</item>
-        <item>"ENORME"</item>
+        <item>"Enorme"</item>
     </string-array>
 
     <string-array name="clan_war_sizes">
