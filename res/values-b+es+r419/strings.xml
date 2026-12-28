@@ -68,13 +68,13 @@
     <string name="Difficulty_">"Dificultad:"</string>
     <string name="Delay_Disconnect">"Retraso en la desconexión"</string>
 
-    <string name="Max_Players">"Jugadores Máximos"</string>
-    <string name="Min_Players">"Jugadores Mínimos"</string>
+    <string name="Max_Players">"Máx. jugadores"</string>
+    <string name="Min_Players">"Mín. jugadores"</string>
 
     <string name="OK">"VALE"</string>
     <string name="CANCEL">"CANCELAR"</string>
     <string name="Chat_Name">"Nombre del Chat"</string>
-    <string name="Max_People">"Personas Máximas"</string>
+    <string name="Max_People">"Máx. personas"</string>
     <string name="START">"EMPEZAR"</string>
     <string name="CREATE">"CREAR"</string>
     <string name="CUSTOM_GAMES">"PARTIDAS PERSONALIZADAS"</string>
@@ -101,7 +101,7 @@
     <string name="To_use_this_skin_you_must_earn_the_achievement">"Para utilizar esta skin tienes que completar el logro"</string>
     <string name="To_use_this_skin_you_must_reach_level">"Para utilizar esta skin tienes que alcanzar el nivel"</string>
 
-    <string name="Single_Player_Stats">"Estadísticas en modo "Un Jugador""</string>
+    <string name="Single_Player_Stats">"Estadísticas en modo \"Un Jugador\""</string>
 
     <string name="Level">"Nivel"</string>
     <string name="PAUSED">"EN PAUSA"</string>
@@ -115,7 +115,7 @@
     <string name="Private">"Privado"</string>
     <string name="Public">"Público"</string>
     <string name="Bot">"Bot"</string>
-    <string name="You">"Usted"</string>
+    <string name="You">"Tú"</string>
     <string name="This_player_is_a_bot">"Este jugador es un bot"</string>
     <string name="This_player_is_not_signed_in">"Este jugador no está conectado"</string>
 
@@ -168,7 +168,7 @@
     <string name="Blobastrophe">"Blobástrofe"</string>
     <string name="Blobihilation">"Blobiquilación"</string>
     <string name="Blobageddon">"Blobagedón"</string>
-    <string name="Blobocalypse">"Blobocalípsis"</string>
+    <string name="Blobocalypse">"Blobocalipsis"</string>
 
     <string name="Experienced_Nebulator">"Jugador Experimentado"</string>
     <string name="Expert_Nebulator">"Jugador Experto"</string>
@@ -206,7 +206,7 @@
     <string name="Absorb_16_player_blobs_without_restarting">"Absorbe 16 jugadores sin reiniciar"</string>
     <string name="Absorb_32_player_blobs_without_restarting">"Absorbe 32 jugadores sin reiniciar"</string>
     <string name="Absorb_48_player_blobs_without_restarting">"Absorbe 48 jugadores sin reiniciar"</string>
-    <string name="Absorb_80_player_blobs_without_restarting">"Absorbe 80 jugadores  sin reiniciar"</string>
+    <string name="Absorb_80_player_blobs_without_restarting">"Absorbe 80 jugadores sin reiniciar"</string>
     <string name="Absorb_160_player_blobs_without_restarting">"Absorbe 160 jugadores sin reiniciar"</string>
     <string name="Absorb_240_player_blobs_without_restarting">"Absorbe 240 jugadores sin reiniciar"</string>
 
@@ -333,7 +333,7 @@
     <string name="Win_a_Teams_Time_Game">"Gana una partida de Equipos Tiempo"</string>
     <string name="Reach_a_score_of_">"Alcanza una puntuación de "</string>
     <string name="_in_a_FFA_Game">" en una partida de TCT"</string>
-    <string name="_in_a_Teams_Game">" en un partida de Equipos"</string>
+    <string name="_in_a_Teams_Game">" en una partida de Equipos"</string>
     <string name="_dots">" Puntos"</string>
     <string name="_player_blobs">" Blobs del jugador"</string>
     <string name="Absorb_">"Absorber "</string>
@@ -484,7 +484,7 @@
 
     <string name="Already_in_arena_">"En la Arena "</string>
     <string name="Already_in_queue_">"En la cola "</string>
-    <string name="Invalid_Account_ID_">"ID de cuenta inválida "</string>
+    <string name="Invalid_Account_ID_">"ID de cuenta inválido "</string>
 
     <string name="Validating">"Validando"</string>
 
@@ -525,7 +525,7 @@
     <string name="Start_Clan_War">"Empezar Guerra de Clanes</string>
     <string name="Min_Level">"Nivel Mínimo"</string>
     <string name="SAVE">"GUARDAR"</string>
-    <string name="Player_does_not_meet_the_minimum_level_requirement_to_join_the_clan_">"Este jugador no cumple con el requisito mínimo de nvel para unirse a este clan:"</string>
+    <string name="Player_does_not_meet_the_minimum_level_requirement_to_join_the_clan_">"Este jugador no cumple con el requisito mínimo de nivel para unirse a este clan:"</string>
     <string name="Insufficient_Permission">"Permiso Insuficiente"</string>
     <string name="DOMINATION">"DOMINACIÓN"</string>
     <string name="DOM_Domination">"Dominar en Dominación"</string>
@@ -560,7 +560,7 @@
     <string name="Leave_Team">"Abandonar Equipo"</string>
 
     <string name="Remove_Player">"Eliminar Jugador"</string>
-    <string name="Reject_Invitation">"Rechazar Invitacion"</string>
+    <string name="Reject_Invitation">"Rechazar Invitación"</string>
     <string name="Leave_Game">"Abandonar el Juego"</string>
     <string name="Remove_Friend">"Eliminar Amigo"</string>
     <string name="Remove_Clan_Member">"Expulsar miembro del Clan"</string>
@@ -578,7 +578,7 @@
     <string name="Control_Opacity_">"Control de opacidad:"</string>
     <string name="You_dont_own_the_team_">"No eres el dueño del equipo:"</string>
     <string name="User_has_already_been_invited_">"El usuario ya ha sido invitado "</string>
-    <string name="Maximum_players_allowed_on_the_team_">"Máximos jugadores permitidos en el equipo:"</string>
+    <string name="Maximum_players_allowed_on_the_team_">"Máximo de jugadores permitidos en el equipo:"</string>
     <string name="Name_is_already_in_use_">"Este nombre ya está en uso "</string>
     <string name="User_is_not_in_the_team_">"Este usuario no está en el equipo "</string>
     <string name="You_are_not_invited_to_team_">"No has sido invitado al equipo "</string>
@@ -597,7 +597,7 @@
 
     <string name="Enable_Custom_Skin">"Habilitar skin personalizada"</string>
     <string name="Use_Custom_Skin">"Skin\npersonalizada"</string>
-    <string name="custom_skin_description">"Esta característica te permite utilizar la imagen que quieras como su skin. Esto sólo cambiará la skin que ves. Otras personas no verán tu aspecto personalizado."</string>
+    <string name="custom_skin_description">"Esta característica te permite utilizar la imagen que quieras como tu skin. Esto sólo cambiará la skin que ves. Otras personas no verán tu aspecto personalizado."</string>
     <string name="CUSTOM_SKIN">"SKIN PERSONALIZADA"</string>
 
     <string name="Facebook_Profile">"Perfil de Facebook"</string>
@@ -703,7 +703,7 @@
     <string name="banned_until">"Baneado hasta"</string>
     <string name="Note_Collector">"Coleccionista de Notas"</string>
     <string name="Note_Hoarder">"Acaparador de Notas"</string>
-    <string name="Note_Mogul">Magnate de Notas"</string>
+    <string name="Note_Mogul">"Magnate de Notas"</string>
     <string name="Collect_1_000_notes_">"Recoge 1,000 notas."</string>
     <string name="Collect_5_000_notes_">"Recoge 5,000 notas."</string>
     <string name="Collect_10_000_notes_">"Recoge 10,000 notas."</string>
@@ -755,7 +755,7 @@
     <string name="Transparency">"Transparencia"</string>
     <string name="upload_info">"Se puede lograr una mejor calidad sin transparencia o con imágenes simples."</string>
     <string name="Compression_Quality_">"Calidad de compresión:"</string>
-    <string name="inapproriate_info">"Skins que incluyan cualquier cosa que implique odio, Gore, Obscenidad, Violencia, Drogas, Sexo, Desnudos, Selfies de cuerpo entero y Skins de Nebulous sin modificar."</string>
+    <string name="inapproriate_info">"Skins que incluyan cualquier cosa que implique odio, gore, obscenidad, violencia, drogas, sexo, desnudos, selfies de cuerpo entero y skins de Nebulous sin modificar."</string>
     <string name="Are_you_sure_you_want_to_upload_this_skin_">"¿Está seguro de que desea subir esta skin?"</string>
     <string name="Grant_Permission">"Conceder Permiso"</string>
     <string name="Nebulous_needs_Storage_permissions_to_backup_your_single_player_progress_">"Nebulous necesita permisos de almacenamiento de copia de seguridad de su progreso para un jugador "</string>
@@ -781,7 +781,7 @@
     <string name="BLOCK">"BLOQUEAR"</string>
     <string name="DELETE">"BORRAR"</string>
     <string name="Note__You_can_unblock_someone_by_sending_them_a_friend_request_">"Nota: Se puede desbloquear a alguien enviándole una solicitud de amistad "</string>
-    <string name="Select_Friend">"Elije un Amigo"</string>
+    <string name="Select_Friend">"Elige un Amigo"</string>
     <string name="Failed_to_send_mail_">"No se pudo enviar el correo "</string>
     <string name="In_Game_Mail">"Correo del Juego"</string>
     <string name="Nav_Buttons_">"Botones Chat/desafíos:"</string>
@@ -837,7 +837,7 @@
     <string name="Support">Soporte</string>
     <string name="Already_Blocked">Ya has bloqueado</string>
     <string name="Cannot_block_more_than_x_accounts_">No se pueden bloquear más de %d cuentas </string>
-    <string name="This_is_you_">Este es usted.</string>
+    <string name="This_is_you_">Este eres tú.</string>
     <string name="Win_a_Paint_Game">Gana una partida de Pintar</string>
     <string name="Whiteout">Corrector</string>
     <string name="Speed_Painter">Pintor Veloz</string>
@@ -882,7 +882,7 @@
     <string name="Free_Agent">Agente Gratis</string>
     <string name="This_player_selected_a_different_teammate_">Este jugador seleccionó un compañero diferente.</string>
     <string name="muted_until">Silenciado Hasta</string>
-    <string name="Content_rating_of_the_app_may_change_when_playing_multiplayer">La calidad de la aplicación podría cambiar cuando se está en modo multijugador</string>
+    <string name="Content_rating_of_the_app_may_change_when_playing_multiplayer">La clasificación de contenido de la aplicación puede cambiar al jugar en modo multijugador</string>
     <string name="UI_Opacity_">Opacidad de la interfaz</string>
     <string name="LOAD">CARGAR</string>
     <string name="REMOVE">ELIMINAR</string>
@@ -925,7 +925,7 @@
     <string name="BLOB_COLOR">"COLOR DE BLOB"</string>
     <string name="ENABLED">"HABILITADO"</string>
     <string name="Enable_Custom_Blob_Color">"Habilitar color personalizado del blob"</string>
-    <string name="Choose_Menu">"Elije el menú"</string>
+    <string name="Choose_Menu">"Elige el menú"</string>
     <string name="SPECTATE">"OBSERVAR"</string>
     <string name="INVITE">INVITAR</string>
     <string name="error_1">Únicamente el líder o colíderes pueden enviar un correo al clan</string>
@@ -946,7 +946,7 @@
     <string name="HAPPY_BIRTHDAY_">¡FELIZ CUMPLEAÑOS!</string>
     <string name="Years">Años</string>
     <string name="Friend_Added_">¡Amigo Agregado!</string>
-    <string name="_in_a_16x_Split_Game"> en un Juego de Separarse x16</string>
+    <string name="_in_a_16x_Split_Game"> en una partida de Separarse x16</string>
     <string name="Rules">Reglas</string>
     <string name="Nebulous_Rules" translatable="true" tools:ignore="Untranslatable">
 Reglas de Nebulous\n
@@ -974,7 +974,7 @@ Si ves a un jugador que esté rompiendo las reglas del juego, favor de denunciar
     <string name="Blob_Chat_Bubbles">Burbuja de Chat</string>
     <string name="CHRISTMAS_ADVENT_SKINS">ADVIENTO NAVIDEÑO</string>
     <string name="You_cannot_open_this_present_yet_">¡No puedes abrir este regalo todavía!</string>
-    <string name="Open_Present">Regalo Abierto</string>
+    <string name="Open_Present">Abrir regalo</string>
     <string name="OPEN">ABRIR</string>
     <string name="Halo">Halo</string>
     <string name="To_use_this_halo_you_must_be_at_least_level_s_and_unlock_s_achievements">"Para usar este halo debes tener un nivel mínimo %1$s y desbloquear logros %2$s"</string>
@@ -1003,9 +1003,9 @@ Si ves a un jugador que esté rompiendo las reglas del juego, favor de denunciar
     <string name="Pet_2">Mascota 2</string>
     <string name="Second_Pet">¡Te permite tener dos mascotas al mismo tiempo!</string>
     <string name="This_item_requires">Este elemento requiere</string>
-    <string name="Not_enough_Plasma">No hay suficiente Ñlasma</string>
+    <string name="Not_enough_Plasma">No hay suficiente Plasma</string>
     <string name="MARK_UNREAD">MARCAR NO LEÍDO</string>
-    <string name="ROYALE_DUO">DUO REAL</string>
+    <string name="ROYALE_DUO">DÚO REAL</string>
     <string name="Choose_Partner">Elegir Compañero</string>
     <string name="REMOVE_FRIEND">ELIMINAR AMIGO</string>
     <string name="Creator">Creador</string>
@@ -1133,7 +1133,7 @@ Esta es una lista de cosas * PROHIBIDAS * en las skins personalizadas; si compra
     <string name="pack_info">Después de comprar este paquete de skins, sus máscaras exclusivas aparecerán en la parte superior de los menús de selección de skins..</string>
     <string name="EXCLUSIVE_skins_pets_hats_and_more_">¡EXCLUSIVO Skins, Mascotas, Sombreros y Más!</string>
     <string name="BUY_NOW_">¡COMPRAR AHORA!</string>
-    <string name="already_purchased">Usted o la persona para la que está comprando esto ya son dueños de esto.</string>
+    <string name="already_purchased">Tú o la persona para la que estás comprando esto ya lo tienen.</string>
     <string name="Halo_Animations">Animación de Halo</string>
     <string name="Trick_Notifications">Notificación de Tricks</string>
     <string name="Channel">Canal</string>
@@ -1187,11 +1187,11 @@ Esta es una lista de cosas * PROHIBIDAS * en las skins personalizadas; si compra
     <string name="Position_in_queue">Posición en fila</string>
     <string name="PROFILE_MENU_BACKGROUND_COLOR">COLOR DE FONDO DE PERFIL</string>
     <string name="DARK_MATTER">MATERIA OSCURA</string>
-    <string name="Textures_will_be_regenerated_">Se regenerarán texturas negras y skins personalizados.</string>
+    <string name="Textures_will_be_regenerated_">Se regenerarán texturas negras y skins personalizadas.</string>
 
     <string name="Enable_Profile_Colors">Habilitar Colores de Perfil</string>
     <string name="mother_cell" translatable="true" tools:ignore="Untranslatable">célula madre</string>
-    <string name="shrink" translatable="true" tools:ignore="Untranslatable">encongimiento</string>
+    <string name="shrink" translatable="true" tools:ignore="Untranslatable">encogimiento</string>
     <string name="collect_all" translatable="true" tools:ignore="Untranslatable">recoger todo</string>
     <string name="magic_blob" translatable="true" tools:ignore="Untranslatable">blob mágico</string>
     <string name="ice_split" translatable="true" tools:ignore="Untranslatable">hielo partido</string>
@@ -1219,7 +1219,7 @@ Esta es una lista de cosas * PROHIBIDAS * en las skins personalizadas; si compra
     <string name="Enable__Multiskin">"Habilitar\nMultiskin"</string>
     <string name="multiskin_description" translatable="true" tools:ignore="Untranslatable">"Multiskin te permite usar dos skins que se alternan. Tú eliges qué tan rápido cambian. Cuando llegues al nivel 1,000, esta característica es gratuita. Si compras Multiskin antes del nivel 1,000, recuperarás el plasma cuando lo alcances."</string>
     <string name="MULTISKIN">MULTISKIN</string>
-    <string name="DISABLED">DESHABILITAR</string>
+    <string name="DISABLED">DESHABILITADO</string>
     <string name="Refund__Multiskin">"Reembolso\nMultiskin"</string>
     <string name="Invalid_Clan_ID_">ID de Clan inválida.</string>
     <string name="MUTED">SILENCIADO</string>
@@ -1227,7 +1227,7 @@ Esta es una lista de cosas * PROHIBIDAS * en las skins personalizadas; si compra
     <string name="Choose_Skin_Size">Elige el tamaño de la skin</string>
     <string name="Other_players_will_not_be_able_to_hear_you_">¡Otros jugadores no podrán escucharte!</string>
     <string name="Allow_permission_to_enable_voice_recording_">Permitir permiso para habilitar la grabación de voz.</string>
-    <string name="voice_chat_prompt">La clasificación de contenido de la aplicación puede cambiar con el chat de voz habilitado. Para mejorar audio, usa audifonos.</string>
+    <string name="voice_chat_prompt">La clasificación de contenido de la aplicación puede cambiar con el chat de voz habilitado. Para mejorar el audio, usa audifonos.</string>
     <string name="Only_leader_can_answer_requests_">Sólo el líder puede responder a las solicitudes.</string>
     <string name="Sent_request_not_invited_">Solicitud Enviada (no invitada).</string>
     <string name="REMOVE_SKIN_FROM_COMMUNITY_">¡QUITAR SKIN DE LA PESTAÑA COMUNIDAD!</string>
@@ -1318,7 +1318,7 @@ Esta es una lista de cosas * PROHIBIDAS * en las skins personalizadas; si compra
 1. Una fotografía de una persona a skins de comunidad. Si no se sube a comunidad podría ser aprobada.
 2. Una fotografía de alguien sin camisa.
 3. Alguien en una pose o escena sugerente.
-4. Representaciones de alcohol o drogas (incluída la marihuana o tabaco).
+4. Representaciones de alcohol o drogas (incluida la marihuana o tabaco).
 5. Obra de arte que ya existe en nebulous, como skins de nivel. Debe ser modificado de alguna manera significativa.
 
 Subir la misma skin NO aprobada varias veces resultará en más sanciones o en una prohibición."
@@ -1369,10 +1369,10 @@ Comandos:
     <string name="Allow_Recombine">Permitir Recombinar</string>
     <string name="Defenders">Defensores</string>
     <string name="Attackers">Atacantes</string>
-    <string name="MEGA_SPLIT">MEGA SEPARACION 64x</string>
+    <string name="MEGA_SPLIT">MEGA SEPARACIÓN 64x</string>
     <string name="Missing_Permissions">Permisos que faltan</string>
     <string name="DELETE_ACCOUNT">ELIMINAR CUENTA</string>
-    <string name="delete_prompt">¿Estás seguro de que deseas eliminar su cuenta? ¡Esto es PERMANENTE y NO SE PUEDE DESHACER!</string>
+    <string name="delete_prompt">¿Estás seguro de que deseas eliminar tu cuenta? ¡Esto es PERMANENTE y NO SE PUEDE DESHACER!</string>
 
 
     <string name="Type">Escribir</string>
