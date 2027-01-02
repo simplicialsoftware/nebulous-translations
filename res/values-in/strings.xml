@@ -94,7 +94,7 @@
     <string name="PAUSED">"DIJEDA"</string>
     <string name="FRIENDS">"TEMAN"</string>
     <string name="Warning">"Peringatan"</string>
-    <string name="SIGNING_IN">"LOGIN…"</string>
+    <string name="SIGNING_IN">"MASUK…"</string>
     <string name="New_Friend_Request">"Permintaan Teman Baru"</string>
     <string name="REQUEST_FRIEND">"PERMINTAAN TEMAN"</string>
     <string name="Private">"Pribadi"</string>
@@ -1188,7 +1188,7 @@ Perintah:
     <string name="MEGA_SPLIT">MEGA SPLIT 64x</string>
     <string name="Missing_Permissions">Izin Hilang</string>
     <string name="DELETE_ACCOUNT">HAPUS AKUN</string>
-    <string name="delete_prompt">Apakah Anda yakin ingin menghapus akun Anda? Ini PERMANEN dan TIDAK DAPAT DIBATALKAN!</string>
+    <string name="delete_prompt">hapus perintah</string>
     <string name="Type">Ketik</string>
     <string name="Complete_campaign_mission_">Selesaikan kampanye misi</string>
     <string name="Specify_Reason_">Alasan spesifik:</string>
@@ -1197,7 +1197,7 @@ Perintah:
     <string name="FREE">GRATIS</string>
     <string name="x5_Clan_XP_1_Day">5X XP KLAN 1 HARI</string>
     <string name="x5_Clan_XP_7_days">5X XP KLAN 7 HARI</string>
-    <string name="x5_Clan_XP_Perm">5X XP KLAN PERMANEN!</string>
+    <string name="x5_Clan_XP_Permanent">5X XP KLAN PERMANEN!</string>
     <string name="Quin">5X</string>
     <string name="x5_XP_1_Hour">5X XP 1 JAM</string>
     <string name="x5_XP_24_hours">5X XP 24 JAM</string>
@@ -1212,8 +1212,8 @@ Perintah:
     <string name="clan_id">ID KLAN</string>
     <string name="language_change_warning">Mengubah bahasa akan menyebabkan aplikasi dimulai ulang</string>
     <string name="xmas_gift_boost_message">Kamu mendapatkan hadiah 3x Plasma Tambahan untuk 1 hari!</string>
-    <string name="no_response">Tidak bisa bergabung ke server. Mohon cek koneksi internet Anda.</string>
-    <string name="RAMADAN">RAMADHAN</string>
+    <string name="no_response">tidak ada respons</string>
+    <string name="RAMADHAN">RAMADHAN</string> 
     <string name="SUDDEN_ATTACK">SERANGAN MENDADAK</string>
     <string name="_2x_skin_resolution">2x Skin Resolusi</string>
     <string name="pm">PM</string>
