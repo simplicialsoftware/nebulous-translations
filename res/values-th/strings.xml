@@ -1,18 +1,18 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="Players">"ผู้เล่น"</string>
-    <string name="Control_">"ควบคุม:"</string>
+        <string name="Players">ผู้เล่น</string>
+        <string name="Control_">การควบคุม:</string>
     <string name="CLOSE">"ปิด"</string>
-    <string name="Stick_Size_">"ขนาดปุ่มลากควบคุม:"</string>
-    <string name="Stick_Margin_">"ปุ่มลากควบคุมติดริมขอบ:"</string>
-    <string name="Button_Size_">"ขนาดปุ่มกด:"</string>
-    <string name="Button_Margin_">"ปุ่มกดติดริมขอบ:"</string>
-    <string name="Buttons_">"ปุ่มกด:"</string>
+    <string name="Stick_Size_">"ขนาดจอย:"</<string>
+    <string name="Stick_Margin_">"ระยะห่างจอย:"</<string>
+    <string name="Button_Size_">"ขนาดปุ่ม:"</string>
+    <string name="Button_Margin_">"ระยะห่างปุ่ม:"</<string>
+    <string name="Buttons_">"ปุ่มกด:"</<string>
     <string name="DEFAULTS">"ค่าเริ่มต้น"</string>
     <string name="WEEKLY">"ประจำสัปดาห์"</string>
     <string name="DAILY">"ประจำวัน"</string>
-    <string name="Server_">"เซิร์ฟเวอร์:"</string>
+    <string name="Server_">"เซิร์ฟ:"</<string>
     <string name="Game_Mode_">"โหมดเกม:"</string>
-    <string name="Show_Names">"แสดงชื่อ"</string>
+    <string name="Show_Names">"แสดงชื่อผู้เล่น"</<string>
     <string name="Show_Avatars">"แสดงสกิน"</string>
     <string name="PLAY">"เล่น"</string>
     <string name="OPTIONS">"ตัวเลือก"</string>
@@ -1357,7 +1357,7 @@
     </string-array>
 
     <string-array name="themes">
-        <item>"ดาว (มืด)"</item>
+        <item>"ดาว (ธีมดาว)"</item>
         <item>"ตาราง (มืด)"</item>
         <item>"ตาราง (ขาว)"</item>
         <item>"กำหนดเอง"</item>
@@ -1368,7 +1368,7 @@
         <item>"ง่าย"</item>
         <item>"กลาง"</item>
         <item>"ยาก"</item>
-        <item>"เป็นไปไม่ได้"</item>
+        <item>"นรก"</item>
     </string-array>
 
     <string-array name="sizes">
@@ -1376,7 +1376,7 @@
         <item>"เล็ก"</item>
         <item>"ปกติ"</item>
         <item>"ใหญ่"</item>
-        <item>"มหึมา"</item>
+        <item>"โครตใหญ่"</item>
     </string-array>
 
     <string-array name="clan_war_sizes">
